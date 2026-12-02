@@ -48,7 +48,7 @@ I test 161 kV transformers by day and write the plant's software by night.
 
 | Repo | What it is | Language | ★ | Last push |
 |---|---|---|---|---|
-| [ai-courtroom-debate](https://github.com/KRISH-exe-29/ai-courtroom-debate) | ⚖️ AI courtroom: two AI lawyers debate your idea or decision, a blind AI judge scores every move and delivers a verdict. Multi-agent LLM debate with a measured judge. Works with Claude, Gemini, Ollama or your coding agent. | TypeScript | 0 | 2026-11-24 |
+| [ai-courtroom-debate](https://github.com/KRISH-exe-29/ai-courtroom-debate) | ⚖️ AI courtroom: two AI lawyers debate your idea or decision, a blind AI judge scores every move and delivers a verdict. Multi-agent LLM debate with a measured judge. Works with Claude, Gemini, Ollama or your coding agent. | TypeScript | 0 | 2026-12-01 |
 | [ai-agent-skill-router](https://github.com/KRISH-exe-29/ai-agent-skill-router) | AI agent skill router + skill manager: auto-pick the right skills, subagents, plugins and MCP servers for every task in Claude Code, Codex, Cursor, Gemini CLI, Copilot and Antigravity, and audit duplicate or unused skills with safe, approved cleanup and undo. | JavaScript | 3 | 2026-11-23 |
 | [transformer-test-planner](https://github.com/KRISH-exe-29/transformer-test-planner) | Plans the IEC 60076 tests for each power transformer unit. Built with Next.js and TypeScript, deployed on Vercel. | TypeScript | 3 | 2026-11-23 |
 | [Fasteners-Project](https://github.com/KRISH-exe-29/Fasteners-Project) | Hardware automation for Indo Tech Transformers: reads a hardware PDF and generates the fastener Excel and PDF with weights. Python desktop app. | Python | 3 | 2026-11-23 |
