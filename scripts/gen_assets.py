@@ -98,7 +98,7 @@ hero = f"""<defs>{GRAD}
 <g transform="translate(838,52)">
   <rect width="292" height="40" rx="20" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".12"/>
   <circle class="pulse" cx="22" cy="20" r="5" fill="{TEAL}"/>
-  <text x="38" y="26" font-family="{SANS}" font-size="16" fill="{TEXT}">Digitalisation · Indo Tech Transformers</text>
+  <text x="38" y="26" font-family="{SANS}" font-size="16" fill="{TEXT}">Digitalisation · Power transformer plant</text>
 </g>"""
 write("hero.svg", W, H, hero, "Krishna Raju: electrical engineer and software builder. I build the software a transformer factory runs on.")
 
@@ -193,7 +193,7 @@ ms = [("2024", "National finalist", ["Competitive engineering", "technical sympo
       ("2025", "Patent holder", ["Street lighting with", "automatic fault detection"]),
       ("2025", "Rank #7 nationally", ["IIT Bombay NEC,", "1500+ colleges"]),
       ("2025", "Runner-up", ["Fish Tank pitch,", "IIT Bombay E-Summit"]),
-      ("2026", "9 apps shipped", ["Digitalisation team,", "Indo Tech Transformers"])]
+      ("2026", "9 apps shipped", ["Digitalisation team,", "power transformer plant"])]
 nodes = []
 for i, (yr, title, sub) in enumerate(ms):
     x = 120 + i * 240
@@ -207,7 +207,7 @@ for i, (yr, title, sub) in enumerate(ms):
 write("milestones.svg", 1200, 230, f"""<defs>{GRAD}</defs>
 <line x1="120" x2="1080" y1="100" y2="100" stroke="{LINE}" stroke-width="3" stroke-linecap="round"/>
 <line x1="120" x2="1080" y1="100" y2="100" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
-{''.join(nodes)}""", "Milestones: 2024 national finalist; 2025 patent holder, rank 7 at IIT Bombay NEC, runner-up at IIT Bombay E-Summit Fish Tank; 2026 nine apps shipped at Indo Tech Transformers")
+{''.join(nodes)}""", "Milestones: 2024 national finalist; 2025 patent holder, rank 7 at IIT Bombay NEC, runner-up at IIT Bombay E-Summit Fish Tank; 2026 nine apps shipped at a power transformer plant")
 
 # ─────────────────────────── DIVIDER ───────────────────────────
 write("divider.svg", 1200, 40, f"""<defs>{GRAD}

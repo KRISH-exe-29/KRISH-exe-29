@@ -14,10 +14,10 @@ QUOTE = "Engineering isn't just circuits and code. It's building things that mak
 
 # org, role, when, where, what, win
 EXPERIENCE = [
-    ("Indo Tech Transformers", "Associate Engineer, Testing & Projects → Digitalisation", "2026 – now", "Kanchipuram",
+    ("A 161 kV transformer plant", "Associate Engineer, Testing & Projects → Digitalisation", "2026 – now", "Kanchipuram",
      "Started in IEC 60076 testing (SFRA, PD, OLTC). Now writes the plant's software.",
      "Fastener standard pitched to the CEO, approved"),
-    ("Bühler India", "Automation Hardware Engineering Intern", "Jun 2025", "Bengaluru",
+    ("An industrial automation firm", "Automation Hardware Engineering Intern", "Jun 2025", "Bengaluru",
      "MCC panels for 8–10 TPH plants: DOL · VFD · soft-starter feeders, I/O cards.",
      "Built a Python tool: 30 min of paperwork → 30 s"),
     ("Inovate Technologies", "Full Stack Developer Intern", "Mar – Jun 2024", "Chennai",
@@ -30,7 +30,7 @@ EXPERIENCE = [
 
 # slug, name, status, url (None = private), hook, impact, stack
 PROJECTS = [
-    ("dispatch", "Dispatch Management", "PRODUCTION", "https://github.com/KRISH-exe-29/Dispatch-ITTL",
+    ("dispatch", "Dispatch Management", "PRODUCTION", "https://github.com/KRISH-exe-29/Dispatch-Manager",
      "Work order → packing → loading → gate pass.", "5 roles · 128 tests · auto escalations", "React 19 · Supabase · PL/pgSQL"),
     ("job-lens", "Job Lens", "LIVE", "https://krishna-ittl.github.io/Candidate-Screener/",
      "100 resumes in. A ranked shortlist out.", "Offline AI · OCR · Excel reports", "TypeScript · Transformers.js"),
@@ -44,10 +44,10 @@ PROJECTS = [
      "A light bubble that follows the car.", "60% less energy · GPS fault alerts", "C · ESP8266 · MERN"),
     ("rtcc", "RTCC & M.Box Tracker", "IN USE", "https://github.com/KRISH-exe-29/Pannel-Box-Transformers-",
      "Chases pending points so nobody has to.", "48-hour auto follow-ups", "React · Express · node-cron"),
-    ("industrial-data", "Industrial Data System", "LIVE", "https://github.com/KRISH-exe-29/indotech-transformers",
+    ("industrial-data", "Industrial Data System", "LIVE", "https://github.com/KRISH-exe-29/industrial-data-system",
      "QR-tagged test data + a 3D transformer.", "4 role modules · OTP admin", "React · Three.js"),
     ("hwe-tool", "HWE Automation Tool", "SHIPPED", None,
-     "Feeder classes, loads and I/O in one click.", "30 min → 30 s at Bühler", "Python · Streamlit"),
+     "Feeder classes, loads and I/O in one click.", "30 min → 30 s in industrial automation", "Python · Streamlit"),
     ("flood", "Flood Alerting System", "BUILT", None,
      "Rising water, instant alerts.", "90% lower outage risk", "IoT · Embedded C"),
     ("capextrace", "CapexTrace", "IN BUILD", None,
