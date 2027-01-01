@@ -15,12 +15,12 @@
 
 | Repo | What it is | Language | ★ | Last push |
 |---|---|---|---|---|
-| [ai-courtroom-debate](https://github.com/KRISH-exe-29/ai-courtroom-debate) | ⚖️ AI courtroom: two AI lawyers debate your idea or decision, a blind AI judge scores every move and delivers a verdict. Multi-agent LLM debate with a measured judge. Works with Claude, Gemini, Ollama or your coding agent. | TypeScript | 0 | 2026-12-01 |
-| [ai-agent-skill-router](https://github.com/KRISH-exe-29/ai-agent-skill-router) | AI agent skill router + skill manager: auto-pick the right skills, subagents, plugins and MCP servers for every task in Claude Code, Codex, Cursor, Gemini CLI, Copilot and Antigravity, and audit duplicate or unused skills with safe, approved cleanup and undo. | JavaScript | 3 | 2026-11-23 |
-| [transformer-test-planner](https://github.com/KRISH-exe-29/transformer-test-planner) | Plans the IEC 60076 tests for each power transformer unit. Built with Next.js and TypeScript, deployed on Vercel. | TypeScript | 3 | 2026-11-23 |
-| [Fasteners-Project](https://github.com/KRISH-exe-29/Fasteners-Project) | Hardware automation for a power transformer manufacturer: reads a hardware PDF and generates the fastener Excel and PDF with weights. Python desktop app. | Python | 3 | 2026-11-23 |
-| [PMS](https://github.com/KRISH-exe-29/PMS) | Enterprise Project Management System for a power transformer manufacturer: projects, milestones, an interactive Gantt chart, budgets and role-based access. React 19, Vite and Supabase. | TypeScript | 1 | 2026-11-23 |
-| [Dispatch-Manager](https://github.com/KRISH-exe-29/Dispatch-Manager) | Dispatch management system for a power transformer manufacturer: work orders, packing and loading lists, and vehicle gate tracking with five user roles. React 19, Vite and Supabase. | JavaScript | 2 | 2026-11-23 |
+| [ai-courtroom-debate](https://github.com/KRISH-exe-29/ai-courtroom-debate) | ⚖️ AI courtroom: two AI lawyers debate your idea or decision, a blind AI judge scores every move and delivers a verdict. Multi-agent LLM debate with a measured judge. Works with Claude, Gemini, Ollama or your coding agent. | TypeScript | 0 | 2026-12-29 |
+| [dmat-practice](https://github.com/KRISH-exe-29/dmat-practice) | Offline exam simulator and practice app for the dMAT (Digitaler Mastertest), in a single HTML file. Unofficial study tool. | HTML | 3 | 2026-12-04 |
+| [Dmat](https://github.com/KRISH-exe-29/Dmat) | dMAT Master Practice: source and downloadable build of the offline dMAT exam simulator. The live app is hosted from the dmat-practice repo. | HTML | 0 | 2026-12-04 |
+| [mcc-io-planner](https://github.com/KRISH-exe-29/mcc-io-planner) | ⚡ MCC feeder & PLC I/O planner for industrial automation projects. Upload an equipment list and get starter types (DOL/RDOL/SS/VFD), junction-box mapping, I/O card counts and validation. Runs 100% in the browser. Next.js + SheetJS. | TypeScript | 0 | 2026-12-03 |
+| [industrial-data-system](https://github.com/KRISH-exe-29/industrial-data-system) | QR-based test data collection system for a power transformer plant, with a 3D model view. React client and Node server. | JavaScript | 3 | 2026-12-03 |
+| [Pannel-Box-Transformers-](https://github.com/KRISH-exe-29/Pannel-Box-Transformers-) | RTCC panel and marshaling box tracker for a power transformer plant: inspection stages, pending points and automatic follow-up emails. React, Express and Supabase. | JavaScript | 2 | 2026-12-03 |
 
 <!-- REPOS:END -->
 
